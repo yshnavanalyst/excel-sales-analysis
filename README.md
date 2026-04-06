@@ -26,8 +26,6 @@ This project focuses on analyzing a large dataset (1000+ rows, 30+ columns) usin
 * Data Visualization
 * Pivot Tables
 
-## 🔷 Project Files
+## 🔷 Project Link
 
-* Excel Dataset
-* Dashboard (PDF)
-
+[project.xlsx](https://github.com/user-attachments/files/26511479/project.xlsx)
